@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python extract_images.py:*)",
+      "Bash(python -c:*)",
+      "Bash(dir:*)",
+      "Bash(python check_structure.py:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(start python jsonl_converter_gui.py)",
+      "Bash(findstr:*)",
+      "Bash(python3:*)",
+      "Bash(cmd /c \"python -c \"\"import json,base64,os; path=r''C:\\\\Users\\\\도슈\\\\Downloads\\\\아웃풋_prediction-model-2026-02-19T03_10_18.988089Z_predictions.jsonl''; f=open\\(path,''r'',encoding=''utf-8''\\); lines=f.readlines\\(\\); f.close\\(\\); print\\(''라인수:'',len\\(lines\\)\\); data=json.loads\\(lines[0]\\); cands=data.get\\(''response'',{}\\).get\\(''candidates'',[]\\); parts=cands[0].get\\(''content'',{}\\).get\\(''parts'',[]\\) if cands else []; [print\\(''mimeType:'',p.get\\(''inlineData'',{}\\).get\\(''mimeType''\\),''크기:'',len\\(base64.b64decode\\(p[''inlineData''][''data'']\\)\\)\\) for p in parts if ''inlineData'' in p]\"\"\")",
+      "Bash(cmd /c python \"C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드\\\\analyze_jsonl.py\")",
+      "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && python analyze_jsonl.py\")",
+      "Bash(cmd /c \"python C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드\\\\analyze_jsonl.py 2>&1\")",
+      "Bash(cmd /c \"python C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드\\\\analyze_jsonl.py\")",
+      "Bash(echo:*)",
+      "Bash(powershell -Command \"& python ''C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드\\\\analyze_jsonl.py''\")",
+      "Bash(git --version:*)",
+      "Bash(gh:*)",
+      "Bash(cmd /c \"dir C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 2>&1\")",
+      "Bash(cmd /c \"dir C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드\")",
+      "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && git init 2>&1\")",
+      "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && git init && git remote add origin https://github.com/youngrafwang-beep/claude-workspace.git 2>&1\")",
+      "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && git init\")"
+    ]
+  }
+}
