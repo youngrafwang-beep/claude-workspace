@@ -356,27 +356,21 @@ class JSONLCreatorApp:
                                 "role": "user",
                                 "parts": [
                                     {
+                                        "text": prompt  # 각 프롬프트를 개별적으로
+                                    },
+                                    {
                                         "fileData": {
                                             "fileUri": f"gs://tiink/Model1photo/{model}.png",
                                             "mimeType": "image/png"
                                         }
-                                    },
-                                    {
-                                        "text": prompt  # 각 프롬프트를 개별적으로
                                     }
                                 ]
                             }],
                             "generationConfig": {
-                                "responseModalities": ["IMAGE"],
-                                "imageGenerationConfig": {
+                                "responseModalities": ["TEXT", "IMAGE"],
+                                "imageConfig": {
                                     "aspectRatio": "2:3",
-                                    "negativePrompt": "",
-                                    "numberOfImages": 1,
-                                    "personGeneration": "allow_all",
-                                    "safetySetting": "block_some",
-                                    "outputOptions": {
-                                        "mimeType": "image/png"
-                                    }
+                                    "imageSize": "2K"
                                 }
                             }
                         }

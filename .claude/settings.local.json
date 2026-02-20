@@ -23,7 +23,9 @@
       "Bash(cmd /c \"dir C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드\")",
       "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && git init 2>&1\")",
       "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && git init && git remote add origin https://github.com/youngrafwang-beep/claude-workspace.git 2>&1\")",
-      "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && git init\")"
+      "Bash(cmd /c \"cd /d C:\\\\Users\\\\도슈\\\\Desktop\\\\클로드 && git init\")",
+      "WebFetch(domain:docs.cloud.google.com)",
+      "WebFetch(domain:github.com)"
     ]
   }
 }
